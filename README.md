@@ -1,5 +1,42 @@
-# Vue 3 + TypeScript + Vite
+📦 Proyecto de Tienda con Conversión de Divisas
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Aplicación web desarrollada con Vue 3 + Vite que muestra un catálogo de productos, permite filtrarlos por categoría y precio, y convierte los precios de USD a Bolívares (VES) en tiempo real usando la API pública de Dólar API Venezuela
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+🚀 Tecnologías usadas
+
+Vue 3 con <script setup>
+Vite
+TypeScript
+TailwindCSS + modo oscuro
+Axios (para consumir APIs)
+
+⚙️ Instalación y ejecución
+
+Clonar el repositorio:
+git clone https://github.com/tuusuario/tu-repo.git
+cd tu-repo
+Instalar dependencias:
+pnpm install
+Ejecutar en desarrollo:
+pnpm run dev
+Compilar para producción:
+pnpm build
+
+📊 Fuentes de datos
+Productos: Fake Store API
+(para catálogo de ejemplo)
+Tasa de cambio: Dólar API Venezuela
+
+🔑 Decisiones técnicas relevantes
+Composable useProducts: Centraliza la lógica de productos, filtros, paginación y tasa de cambio
+API de tasa de cambio: Se reemplazó el mock local por una consulta directa a https://ve.dolarapi.com/v1/dolares/oficial para obtener datos en tiempo real (pyDolarVenezuela NO FUNCIONA)
+Componentización:
+ProductCard.vue → Tarjetas individuales de producto
+Statistics.vue → Métricas generales (productos, categorías, precios, tasa)
+Pagination.vue → Control de paginación
+Modo oscuro: Implementado con clases dark: de Tailwind para mejorar la experiencia visual.
+
+<img width="1502" height="923" alt="image" src="https://github.com/user-attachments/assets/d35260f4-368b-49f3-8b13-b411425c3122" />
+
+<img width="418" height="857" alt="image" src="https://github.com/user-attachments/assets/f4faf887-737c-4a64-bdd9-14b400cb1798" />
+
